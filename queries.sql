@@ -9,8 +9,8 @@ SELECT
   b.status
 FROM
   bookings AS b
-  INNER JOIN users AS u on b.attendee_id = u.id
-  INNER JOIN events AS e on b.event_id = e.id
+  INNER JOIN users AS u ON b.attendee_id = u.id
+  INNER JOIN events AS e ON b.event_id = e.id
 ORDER BY
   b.id;
 
