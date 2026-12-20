@@ -83,7 +83,7 @@ Attributes:
 
 ## ERD
 
-[EventHive ERD](your-erd-link-here)
+[EventHive ERD](https://drawsql.app/teams/siratim-mustakim/diagrams/eventhive-erd-siratim-mustakim)
 
 ---
 
