@@ -139,7 +139,7 @@ First, `WHERE b.status = 'confirmed'` removes cancelled bookings before any grou
 
 ## Viva Video
 
-[EventHive Viva Video](your-viva-video-link-here) *(Make sure the Google Drive or YouTube link is set to Unlisted / Anyone with the link)*
+[EventHive Viva Video](https://drive.google.com/file/d/1s_CEVAHFaKogW3KcGUy3i9fagjTYZg4j/view?usp=sharing)
 
 ---
 
