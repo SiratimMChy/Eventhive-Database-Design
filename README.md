@@ -130,7 +130,9 @@ First, `WHERE b.status = 'confirmed'` removes cancelled bookings before any grou
 
 ## Key Features
 - Three-table PostgreSQL schema with primary keys, foreign keys, and check constraints
-- Historical `total_price` saved at the time of booking
+- Role-based booking rules (both `attendee` and `organizer` can book, while organizers cannot book their own events)
+- Historical `total_price` saved at booking time so later price updates do not affect past bookings
+- Cancellation tracking that restores seats and keeps booking history while excluding cancelled rows from sales reports
 - Practical reporting using `INNER JOIN`, `NOT EXISTS`, `WHERE`, `GROUP BY`, `HAVING`, `COUNT`, and `SUM`
 
 ---
