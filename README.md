@@ -1,4 +1,4 @@
-# EventHive — Database Design & SQL Queries
+# EventHive - Database Design & SQL Queries
 
 ## Project Overview
 
