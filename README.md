@@ -94,7 +94,7 @@ All four reporting queries are in [`queries.sql`](queries.sql) in order, each ma
 
 ### Query 1: INNER JOIN
 **Requirement:**  
-List every booking's ID, attendee name, event ID, event title, ticket count, original total price, and status—including cancelled bookings—sorted by `booking_id` in ascending order.
+List every booking's ID, attendee name, event ID, event title, ticket count, original total price, and status (including cancelled bookings), sorted by `booking_id` in ascending order.
 
 **Explanation:**  
 I joined `bookings` with `users` on `attendee_id` and with `events` on `event_id` using `INNER JOIN`. Since foreign keys guarantee every booking points to a real user and event, nothing gets dropped. Both `confirmed` and `cancelled` rows stay in the output, and `ORDER BY b.id` sorts them from lowest to highest ID.
@@ -145,4 +145,4 @@ First, `WHERE b.status = 'confirmed'` removes cancelled bookings before any grou
 
 ## Conclusion
 
-Overall, EventHive models an event booking workflow with three connected tables and shows how to pull booking history, unbooked events, available tech events, and confirmed sales reports directly with PostgreSQL queries.
+EventHive brings together a three-table PostgreSQL schema and practical SQL reporting in one place. From tracking seat availability and historical ticket prices to handling cancellations and revenue summaries, the design keeps the data consistent while making it straightforward to query.
